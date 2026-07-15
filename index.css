@@ -1,0 +1,30 @@
+/* Base stylesheet referenced by index.html.
+   Complements the inline <style> block; keep global, non-Tailwind rules here. */
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Respect users who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Keyboard focus visibility for accessibility. */
+:focus-visible {
+  outline: 2px solid #1c1917;
+  outline-offset: 2px;
+}

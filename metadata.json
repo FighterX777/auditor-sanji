@@ -1,0 +1,9 @@
+{
+  "name": "auditor-sanji",
+  "description": "AI-Powered Food Safety Compliance Inspector helping small businesses pass health inspections with guided AI analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
